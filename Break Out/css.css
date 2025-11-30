@@ -1,0 +1,89 @@
+html,body{
+
+    margin: 0px;
+    padding: 0px;
+}
+.parent{
+
+    height: 400px;
+    width: 700px;
+    box-shadow: 0px 0px 0px 1px black;
+    margin-left:100px;
+}
+.loose-screen{
+
+background-color: transparent;
+position: absolute;
+height: 100%;
+width: 100%;
+z-index: -100;
+color: red;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 50px;
+font-weight: bold;
+
+}
+.tiles{
+
+    height: 200px;
+    width: 100%;
+
+}
+.tile{
+
+    width: 70px;
+    height: 50px;
+    background-color: blue;
+    box-shadow: inset 0px 0px 0px 1px black;
+    margin: 0px;
+    position: absolute;
+}
+.catcher{
+
+    height: 20px;
+    width: 130px;
+    background-color:transparent;
+    position: absolute;
+    top: 380px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.catcher_child{
+
+    width: 88%;
+    background-color: black;
+    height: 100%;
+    align-self: center;
+
+}
+.ball{
+
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background-color: brown;
+    position: absolute;
+
+}
+.start-button{
+
+    height: 50px;
+    width: 100px;
+    background-color: red;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font: 500;
+
+}
+.score{
+
+    height: 50px;
+    width: 50px;
+}

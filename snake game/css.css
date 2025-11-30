@@ -1,0 +1,77 @@
+html,body{
+
+    margin: 0px;
+    padding:0px;
+    background-color: rgb(0, 0, 0);
+    position: relative;
+    overflow: hidden;
+}
+.parent{
+    
+    height: 500px;
+    width: 500px;
+    background-color: rgb(251, 251, 251);
+    display: flex;
+    flex-wrap: wrap;
+}
+.block{
+
+    height: 50px;
+    width: 50px;
+  
+}
+.block:nth-child(3n){
+
+    background-color: rgb(61, 61, 255);
+}
+.block:nth-child(3n+1){
+
+    background-color: rgb(0, 0, 131);
+}
+.block:nth-child(3n+2){
+
+    background-color: rgb(233, 233, 242);
+}
+.food{
+
+    height: 50px;
+    width: 50px;
+    background-color: red;
+    position:absolute;
+    left: 0px;
+    top: 0px;
+}
+.head{
+
+    height: 50px;
+    width: 50px;
+    background-color: rgb(32, 127, 0);
+    border-radius: 50%;
+    position:relative;
+
+}
+.snake{
+
+    height: 50px;
+    width: 50px;
+    background-color: rgba(62, 247, 0, 0.968);
+    border-radius: 50%;
+    position:relative;
+    top:0px;
+    left:0px;
+}
+.score{
+
+    height: 100px;
+    width: 150px;
+    
+    position: absolute;
+    left: 500px;
+    top: 0px;
+    color: rgb(250, 2, 2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bolder;
+    font-size:xx-large;
+}
